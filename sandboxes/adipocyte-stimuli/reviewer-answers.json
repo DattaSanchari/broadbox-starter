@@ -1,0 +1,19 @@
+{"review":"full","answers":[
+{"id":"V1","variant":null,"answer":"pass"},
+{"id":"V2","variant":null,"answer":"pass"},
+{"id":"V3","variant":null,"answer":"pass"},
+{"id":"V4","variant":null,"answer":"pass"},
+{"id":"V5","variant":null,"answer":"pass"},
+{"id":"V6","variant":null,"answer":"pass"},
+{"id":"V7","variant":null,"answer":"pass"},
+{"id":"V8","variant":null,"answer":"pass"},
+{"id":"V9","variant":null,"answer":"not_applicable"},
+{"id":"V10","variant":null,"answer":"not_applicable"},
+{"id":"V11","variant":null,"answer":"pass"},
+{"id":"V12","variant":null,"answer":"not_applicable"},
+{"id":"V13","variant":null,"answer":"pass"},
+{"id":"V14","variant":null,"answer":"unclear","quote":"Such a pattern can reduce the brute-force experiments needed to scan the space of stimuli, and, if it holds, can help show which drug combinations might counteract disease-like stimuli to maintain metabolic homeostasis.","where":"SPECIFICATION.md, section 6 (Why the experiments are informative), with section 5 (Evaluation)","problem":"The main result is an objective rank correlation against held-out measurements, which is appropriate. The specification does not state what the score does and does not establish. The 36 features include 32 granularity scales that are probably strongly correlated with one another, so the average over features may reflect far fewer independent signals. Whole stimulations (OLP, TII) are held out, but the same stimulation at other glucose levels or conditions is often open, so the score may partly reward interpolation across glucose and condition rather than discovering how stimuli combine. The link from a high score to the stated aim of finding combinations that counteract disease-like stimuli is not discussed."},
+{"id":"V15","variant":null,"answer":"not_applicable"},
+{"id":"V16","variant":null,"answer":"unclear","quote":"The system: an isogenic adipocyte cell type imaged after exposure to single stimuli and mixtures of stimuli (fatty acids, cytokines and others) ... The table has 126 settings, mostly with 4 replicate wells each. Each well gives normalized, cell-level image features.","where":"SPECIFICATION.md, section 2","problem":"The source is recorded measurements, but the specification says little about measurement quality or confounding. It does not say how the features were normalized, whether plate, batch or imaging-day effects are controlled, how large replicate noise is, or whether the 14-day and hypoxia settings were run in separate batches. The sandbox's own check (C11) notes that no replicate-based noise ceiling is given. The held-out split is described and listed, but its limits are not discussed. Those limits include that some stimulations have every setting held out while others are held out only in some conditions. The 'about 4 replicate wells' statement also differs slightly from the check report's '4 to 8 replicates per condition'."}
+],
+"comment":"V9, V10 and V12 are not_applicable because nothing but the standard notebook review is judged, no strategy is declared, and sandbox.json has no check_notes. V15 and V17 are not_applicable because experiments exist and there are no variants. V5 and V6 passed on the public text only. The oracle is a replay table in private/, which I was not allowed to open, so whether the hidden values leak anywhere else is not something I could check."}
