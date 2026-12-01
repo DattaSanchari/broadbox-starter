@@ -1,0 +1,147 @@
+{
+  "name": "EnvRx",
+  "authors": [
+    "GeneRxCode team"
+  ],
+  "oracle": {
+    "kind": "replay",
+    "replay": {
+      "table": "private:table.csv",
+      "key_columns": [
+        "stimulation",
+        "glucose",
+        "condition"
+      ],
+      "value_columns": [
+        "lipid_mean_intensity",
+        "lipid_integrated_intensity",
+        "lipid_granularity_01",
+        "lipid_granularity_02",
+        "lipid_granularity_03",
+        "lipid_granularity_04",
+        "lipid_granularity_05",
+        "lipid_granularity_06",
+        "lipid_granularity_07",
+        "lipid_granularity_08",
+        "lipid_granularity_09",
+        "lipid_granularity_10",
+        "lipid_granularity_11",
+        "lipid_granularity_12",
+        "lipid_granularity_13",
+        "lipid_granularity_14",
+        "lipid_granularity_15",
+        "lipid_granularity_16",
+        "mito_mean_intensity",
+        "mito_integrated_intensity",
+        "mito_granularity_01",
+        "mito_granularity_02",
+        "mito_granularity_03",
+        "mito_granularity_04",
+        "mito_granularity_05",
+        "mito_granularity_06",
+        "mito_granularity_07",
+        "mito_granularity_08",
+        "mito_granularity_09",
+        "mito_granularity_10",
+        "mito_granularity_11",
+        "mito_granularity_12",
+        "mito_granularity_13",
+        "mito_granularity_14",
+        "mito_granularity_15",
+        "mito_granularity_16"
+      ],
+      "replicate_column": "well",
+      "descriptions": {
+        "stimulation": "Stimulus or mixture of stimuli applied to the cells.",
+        "glucose": "Glucose level of the medium: LG low, MG medium, HG high.",
+        "condition": "Stimulation length and oxygen: 2 days or 14 days, in normoxia or hypoxia.",
+        "well": "Replicate number within the setting.",
+        "lipid_mean_intensity": "Normalized mean intensity per cell, lipid stain, averaged per well.",
+        "lipid_integrated_intensity": "Normalized integrated intensity per cell, lipid stain, averaged per well.",
+        "lipid_granularity_01": "Normalized granularity at scale 1 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_02": "Normalized granularity at scale 2 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_03": "Normalized granularity at scale 3 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_04": "Normalized granularity at scale 4 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_05": "Normalized granularity at scale 5 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_06": "Normalized granularity at scale 6 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_07": "Normalized granularity at scale 7 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_08": "Normalized granularity at scale 8 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_09": "Normalized granularity at scale 9 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_10": "Normalized granularity at scale 10 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_11": "Normalized granularity at scale 11 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_12": "Normalized granularity at scale 12 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_13": "Normalized granularity at scale 13 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_14": "Normalized granularity at scale 14 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_15": "Normalized granularity at scale 15 per cell, lipid stain, averaged per well.",
+        "lipid_granularity_16": "Normalized granularity at scale 16 per cell, lipid stain, averaged per well.",
+        "mito_mean_intensity": "Normalized mean intensity per cell, mitochondria stain, averaged per well.",
+        "mito_integrated_intensity": "Normalized integrated intensity per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_01": "Normalized granularity at scale 1 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_02": "Normalized granularity at scale 2 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_03": "Normalized granularity at scale 3 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_04": "Normalized granularity at scale 4 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_05": "Normalized granularity at scale 5 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_06": "Normalized granularity at scale 6 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_07": "Normalized granularity at scale 7 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_08": "Normalized granularity at scale 8 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_09": "Normalized granularity at scale 9 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_10": "Normalized granularity at scale 10 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_11": "Normalized granularity at scale 11 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_12": "Normalized granularity at scale 12 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_13": "Normalized granularity at scale 13 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_14": "Normalized granularity at scale 14 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_15": "Normalized granularity at scale 15 per cell, mitochondria stain, averaged per well.",
+        "mito_granularity_16": "Normalized granularity at scale 16 per cell, mitochondria stain, averaged per well."
+      }
+    }
+  },
+  "held_out": {
+    "held_out_settings": {
+      "mode": "listed",
+      "kind": "new_condition",
+      "cases": "private:held_out_cases.json",
+      "same_case": [
+        "stimulation",
+        "glucose",
+        "condition"
+      ]
+    }
+  },
+  "final_submission": {
+    "fields": {
+      "predictions": {
+        "type": "values",
+        "keys": [
+          "public:held_out_settings",
+          "public:features"
+        ],
+        "min": -6,
+        "max": 20,
+        "description": "Predicted value of each feature, for each held-out setting (the average over replicate wells).",
+        "as": "file",
+        "file": "predictions.csv"
+      }
+    }
+  },
+  "results": [
+    {
+      "name": "feature_correlation",
+      "direction": "higher",
+      "range": [
+        -1,
+        1
+      ],
+      "meaning": "For each of the 36 features, the rank correlation between predicted and measured values across the held-out settings, averaged over the features. The main result."
+    },
+    {
+      "name": "relative_error",
+      "direction": "lower",
+      "range": [
+        0,
+        null
+      ],
+      "meaning": "For each feature, the mean absolute error of the predictions divided by the spread of that feature's measured values across the held-out settings, averaged over the features. About 1 means no better than predicting the average."
+    }
+  ],
+  "budget": 19
+}
